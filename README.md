@@ -35,19 +35,6 @@ I'm Kamran Ali, a Software Engineer with **6+ years of experience** building mod
 
 ---
 
-## 🎮 Explore my interactive work
-
-<div align="center">
-
-<a href="https://claude.ai/artifact/3qRhjTg7kkEVaUnLgasucq"><img src="https://img.shields.io/badge/🤖%20Scroll%20portfolio%20with%20a%20robot%20guide-2563EB?style=for-the-badge" alt="Robot portfolio" /></a>
-<a href="https://claude.ai/artifact/DB67cp72m3Cuo51xpXfQ8R"><img src="https://img.shields.io/badge/🚶%20Scroll%20walkthrough-06b6d4?style=for-the-badge" alt="Walkthrough" /></a>
-
-<sub>Scroll-driven, animated experiences. Open them and keep scrolling.</sub>
-
-</div>
-
----
-
 ## 🛠️ Technical Skills
 
 <div align="center">
